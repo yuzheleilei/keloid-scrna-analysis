@@ -1,0 +1,4 @@
+"group","donor","n","target","target_share","OR","P"
+"IAK","IAK01",3821,"POSTN_P",0.996,35.486,1.26e-48
+"IAK","IAK02",452,"POSTN_P",0,0.099,0.0259
+"IAK","IAK03",789,"POSTN_P",0.242,2.239,0.000157

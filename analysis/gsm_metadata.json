@@ -1,0 +1,212 @@
+{
+ "GSM6797956": {
+  "gse": "GSE220300",
+  "title": "AC01",
+  "source": "Skin",
+  "chars": [
+   "pathology: Keloid",
+   "location: Chest",
+   "gender: Male"
+  ]
+ },
+ "GSM6797957": {
+  "gse": "GSE220300",
+  "title": "AP01",
+  "source": "Skin",
+  "chars": [
+   "pathology: Keloid",
+   "location: Chest",
+   "gender: Male"
+  ]
+ },
+ "GSM6797958": {
+  "gse": "GSE220300",
+  "title": "AC02",
+  "source": "Skin",
+  "chars": [
+   "pathology: Keloid",
+   "location: Back",
+   "gender: Female"
+  ]
+ },
+ "GSM6797959": {
+  "gse": "GSE220300",
+  "title": "AP02",
+  "source": "Skin",
+  "chars": [
+   "pathology: Keloid",
+   "location: Back",
+   "gender: Female"
+  ]
+ },
+ "GSM6797960": {
+  "gse": "GSE220300",
+  "title": "IC01",
+  "source": "Skin",
+  "chars": [
+   "pathology: Keloid",
+   "location: Back",
+   "gender: Male"
+  ]
+ },
+ "GSM6797961": {
+  "gse": "GSE220300",
+  "title": "IP01",
+  "source": "Skin",
+  "chars": [
+   "pathology: Keloid",
+   "location: Back",
+   "gender: Male"
+  ]
+ },
+ "GSM6797962": {
+  "gse": "GSE220300",
+  "title": "MS01",
+  "source": "Skin",
+  "chars": [
+   "pathology: Keloid",
+   "location: Back",
+   "gender: Male"
+  ]
+ },
+ "GSM6797963": {
+  "gse": "GSE220300",
+  "title": "IC02",
+  "source": "Skin",
+  "chars": [
+   "pathology: Keloid",
+   "location: Chest",
+   "gender: Female"
+  ]
+ },
+ "GSM6797964": {
+  "gse": "GSE220300",
+  "title": "IP02",
+  "source": "Skin",
+  "chars": [
+   "pathology: Keloid",
+   "location: Chest",
+   "gender: Female"
+  ]
+ },
+ "GSM6797965": {
+  "gse": "GSE220300",
+  "title": "MS02",
+  "source": "Skin",
+  "chars": [
+   "pathology: Keloid",
+   "location: Chest",
+   "gender: Female"
+  ]
+ },
+ "GSM6797966": {
+  "gse": "GSE220300",
+  "title": "NS01",
+  "source": "Skin",
+  "chars": [
+   "pathology: Scar",
+   "location: Neck",
+   "gender: Female"
+  ]
+ },
+ "GSM4994379": {
+  "gse": "GSE163973",
+  "title": "human_keloid_sample1",
+  "source": "all dermal cells",
+  "chars": [
+   "tissue: dermal",
+   "cell type: all dermal cells",
+   "sample type: keloid"
+  ]
+ },
+ "GSM4994380": {
+  "gse": "GSE163973",
+  "title": "human_keloid_sample2",
+  "source": "all dermal cells",
+  "chars": [
+   "tissue: dermal",
+   "cell type: all dermal cells",
+   "sample type: keloid"
+  ]
+ },
+ "GSM4994381": {
+  "gse": "GSE163973",
+  "title": "human_keloid_sample3",
+  "source": "all dermal cells",
+  "chars": [
+   "tissue: dermal",
+   "cell type: all dermal cells",
+   "sample type: keloid"
+  ]
+ },
+ "GSM4994382": {
+  "gse": "GSE163973",
+  "title": "human_normal_scar_sample1",
+  "source": "all dermal cells",
+  "chars": [
+   "tissue: dermal",
+   "cell type: all dermal cells",
+   "sample type: normal scar"
+  ]
+ },
+ "GSM4994383": {
+  "gse": "GSE163973",
+  "title": "human_normal_scar_sample2",
+  "source": "all dermal cells",
+  "chars": [
+   "tissue: dermal",
+   "cell type: all dermal cells",
+   "sample type: normal scar"
+  ]
+ },
+ "GSM4994384": {
+  "gse": "GSE163973",
+  "title": "human_normal_scar_sample3",
+  "source": "all dermal cells",
+  "chars": [
+   "tissue: dermal",
+   "cell type: all dermal cells",
+   "sample type: normal scar"
+  ]
+ },
+ "GSM3758115": {
+  "gse": "GSE130973",
+  "title": "skin samples from subject y1",
+  "source": "skin",
+  "chars": [
+   "subject: y1, 25y/o"
+  ]
+ },
+ "GSM3758116": {
+  "gse": "GSE130973",
+  "title": "skin samples from subject y2",
+  "source": "skin",
+  "chars": [
+   "subject: y2, 27 y/o"
+  ]
+ },
+ "GSM3758117": {
+  "gse": "GSE130973",
+  "title": "skin samples from subject o1",
+  "source": "skin",
+  "chars": [
+   "subject: o1, 53 y/o"
+  ]
+ },
+ "GSM3758118": {
+  "gse": "GSE130973",
+  "title": "skin samples from subject o2",
+  "source": "skin",
+  "chars": [
+   "subject: o2, 70 y/o"
+  ]
+ },
+ "GSM3758119": {
+  "gse": "GSE130973",
+  "title": "skin samples from subject o3",
+  "source": "skin",
+  "chars": [
+   "subject: o3"
+  ]
+ }
+}

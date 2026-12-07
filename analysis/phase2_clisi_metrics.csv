@@ -1,0 +1,5 @@
+"embedding","label","n_levels","mean_cLISI","median"
+"CCA","celltype",9,1.046,1
+"raw_pca","celltype",9,1.067,1
+"CCA","group",4,2.169,2.137
+"raw_pca","group",4,1.36,1.118

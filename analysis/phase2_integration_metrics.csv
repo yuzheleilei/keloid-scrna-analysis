@@ -1,0 +1,5 @@
+"embedding","label","n_levels","mean_LISI","median_LISI","iLISI_norm"
+"CCA","dataset",4,2.137,2.068,0.379
+"raw_pca","dataset",4,1.258,1.052,0.086
+"CCA","donor_id",14,3.986,3.923,0.23
+"raw_pca","donor_id",14,1.958,1.674,0.074

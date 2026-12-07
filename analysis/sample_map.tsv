@@ -1,0 +1,15 @@
+sample_id	donor_id	group	dataset	format	path1	path2	path3
+AK01	AK01	AK	GSE317970_hospital	10x_dir	/root/autodl-tmp/scRNA/rawdata/AK	.	.
+AC01	AK02	AK	GSE220300	10x_files	/root/autodl-tmp/scRNA/rawdata/unpacked/GSE220300/GSM6797956_AC01_barcodes.tsv.gz	/root/autodl-tmp/scRNA/rawdata/unpacked/GSE220300/GSM6797956_AC01_features.tsv.gz	/root/autodl-tmp/scRNA/rawdata/unpacked/GSE220300/GSM6797956_AC01_matrix.mtx.gz
+AC02	AK03	AK	GSE220300	10x_files	/root/autodl-tmp/scRNA/rawdata/unpacked/GSE220300/GSM6797958_AC02_barcodes.tsv.gz	/root/autodl-tmp/scRNA/rawdata/unpacked/GSE220300/GSM6797958_AC02_features.tsv.gz	/root/autodl-tmp/scRNA/rawdata/unpacked/GSE220300/GSM6797958_AC02_matrix.mtx.gz
+IAK01	IAK01	IAK	GSE317970_hospital	10x_dir	/root/autodl-tmp/scRNA/rawdata/IAK	.	.
+IC01	IAK03	IAK	GSE220300	10x_files	/root/autodl-tmp/scRNA/rawdata/unpacked/GSE220300/GSM6797960_IC01_barcodes.tsv.gz	/root/autodl-tmp/scRNA/rawdata/unpacked/GSE220300/GSM6797960_IC01_features.tsv.gz	/root/autodl-tmp/scRNA/rawdata/unpacked/GSE220300/GSM6797960_IC01_matrix.mtx.gz
+IC02	IAK02	IAK	GSE220300	10x_files	/root/autodl-tmp/scRNA/rawdata/unpacked/GSE220300/GSM6797963_IC02_barcodes.tsv.gz	/root/autodl-tmp/scRNA/rawdata/unpacked/GSE220300/GSM6797963_IC02_features.tsv.gz	/root/autodl-tmp/scRNA/rawdata/unpacked/GSE220300/GSM6797963_IC02_matrix.mtx.gz
+NF1	MS01	MS	GSE163973	10x_dir	/root/autodl-tmp/scRNA/rawdata/unpacked/GSE163973/NF1_matrix	.	.
+NF2	MS02	MS	GSE163973	10x_dir	/root/autodl-tmp/scRNA/rawdata/unpacked/GSE163973/NF2_matrix	.	.
+NF3	MS03	MS	GSE163973	10x_dir	/root/autodl-tmp/scRNA/rawdata/unpacked/GSE163973/NF3_matrix	.	.
+GSMMS02	MS04	MS	GSE220300	10x_files	/root/autodl-tmp/scRNA/rawdata/unpacked/GSE220300/GSM6797965_MS02_barcodes.tsv.gz	/root/autodl-tmp/scRNA/rawdata/unpacked/GSE220300/GSM6797965_MS02_features.tsv.gz	/root/autodl-tmp/scRNA/rawdata/unpacked/GSE220300/GSM6797965_MS02_matrix.mtx.gz
+L2	NS01	NS	GSE130973	rds	/root/autodl-tmp/scRNA/objects/gse130973/L2.rds	.	.
+L3	NS02	NS	GSE130973	rds	/root/autodl-tmp/scRNA/objects/gse130973/L3.rds	.	.
+L4	NS03	NS	GSE130973	rds	/root/autodl-tmp/scRNA/objects/gse130973/L4.rds	.	.
+L5	NS04	NS	GSE130973	rds	/root/autodl-tmp/scRNA/objects/gse130973/L5.rds	.	.
